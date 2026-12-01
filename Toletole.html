@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Folk Valley</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background: url('https://imgs.search.brave.com/NDABgvvJ-X1jv5Pe7Sq1oNJaH3-n2gC9DCOolMeQwE8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4t/djIubWVtZS5jb20v/bWVtZXMvZm9say12/YWxsZXktY2F0L2Zv/bGstdmFsbGV5LWNh/dC1mb2xrLXZhbGxl/eS1jYXQtb3JpZ2lu/YWwud2VicA') no-repeat center/cover;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #0077b6;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .destinos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      width: 250px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      width: 100%;
+    }
+
+    .card h3 {
+      margin: 10px;
+    }
+
+    footer {
+      background: #023e8a;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    input, button {
+      padding: 10px;
+      margin: 5px;
+    }
+
+    button {
+      background: #0077b6;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🌎 Folk Valley</h1>
+  <p>Descubre Folk Valley con nosotros</p>
+</header>
+
+<nav>
+  <a href="#destinos">folks</a>
+  <a href="#busqueda">Buscar</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="destinos">
+  <h2>Folks populares</h2>
+  <div class="destinos">
+    <div class="card">
+      <img src="https://imgs.search.brave.com/Y3q3OXOLDgwYAHQ2jkrRjlOZnK_pEG1eOp6CwArqRho/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wcmV2/aWV3LnJlZGQuaXQv/aS1mb3VuZC10aGUt/b3JpZ2luYWwtZm9s/ay1jYXQtaW1hZ2Ut/djAtYnRnMXVrYWxu/N2VoMS5qcGVnP2F1/dG89d2VicCZzPWI5/ZTQ5NTA1Yzk2ZTU5/NGNlNDdlYTRhOTQ4/ZDJhYjNhZWNiN2Yw/N2Y">
+      <h3>Folk Valley</h3>
+    </div>
+    <div class="card">
+      <img src="https://imgs.search.brave.com/6X7ojE6DF7GL-c42k55owFOG8Sz4dcrmYJbD0IKBYac/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLmlt/Z2ZsaXAuY29tLzVi/M2g4dS5qcGc">
+      <h3>Travestilandia</h3>
+    </div>
+    <div class="card">
+      <img src="https://imgs.search.brave.com/Cu7HWK9bFladYXirDWb25HaJILO5C3icXyT0lO7O-jE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9paDEu/cmVkYnViYmxlLm5l/dC9pbWFnZS41NDYz/MzQ2MDc5LjkzMTIv/YmcsZjhmOGY4LWZs/YXQsNzUweCwwNzUs/Zi1wYWQsNzUweDEw/MDAsZjhmOGY4LnUx/LndlYnA">
+      <h3>Tole Tole </h3>
+    </div>
+  </div>
+</section>
+
+<section id="busqueda">
+  <h2>Buscar femboys</h2>
+  <input type="text" id="destino" placeholder="Femboy">
+  <input type="date" id="fecha">
+  <button onclick="buscarFemboys()">Buscar</button>
+  <p id="resultado"></p>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Email: FolkToleTolephonk2@gmail.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Folk Valley - Todos los Folks reservados</p>
+</footer>
+
+<script>
+  function buscarFemboys() {
+    let destino = document.getElementById("destino").value;
+    let fecha = document.getElementById("fecha").value;
+
+    if(destino === "" || fecha === "") {
+      document.getElementById("resultado").innerText = "Por favor completa todos los campos.";
+    } else {
+      document.getElementById("resultado").innerText = 
+        "Buscando femboys en " + destino + " para la fecha " + fecha + "...";
+    }
+  }
+</script>
+
+</body>
+</html>
